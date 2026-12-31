@@ -8,3 +8,4 @@ B.Tech Mechanical Engineering, NIT Patna (2022-2026). Fresher interested in Pyth
 - Power Automate / RPA Demo - automation workflow sample.
 - Expense Tracker - Python and CSV expense tracker sample.
 - Weather API Demo - Python requests sample with placeholder API key and sample fallback.
+- Customer Churn Analysis - Python and Pandas sample churn analysis by segment.
