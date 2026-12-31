@@ -1,0 +1,11 @@
+{
+  "note": "Fictional sample records for offline practice only - not real customer data.",
+  "records": [
+    {"id": "ORD-001", "customer": "  Sample Customer A  ", "amount": "1,250.50", "status": " Completed "},
+    {"id": "ORD-002", "customer": "Sample Customer B", "amount": 499.99, "status": "pending"},
+    {"id": "ORD-003", "customer": "Sample Customer C", "amount": 899, "status": "COMPLETED"},
+    {"id": "ORD-004", "customer": "Sample Customer D", "amount": "250.00", "status": "cancelled"},
+    {"id": "ORD-005", "customer": "Sample Customer E", "amount": 1750.25, "status": "pending"},
+    {"id": "ORD-006", "customer": "Sample Customer F", "amount": "not-a-number", "status": "pending"}
+  ]
+}
